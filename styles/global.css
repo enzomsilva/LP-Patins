@@ -1,0 +1,34 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --snitap-sun: #FFCD1E;
+    --snitap-sky-mid: #06B6D4;
+    --snitap-sky-light: #67E8F9;
+    --snitap-joy-mid: #DB2777;
+    --snitap-joy-light: #F472B6;
+    --snitap-leaf-mid: #16A34A;
+
+    --text: #000000;
+    --highlights: #000000;
+    --background: #FAFAFA;
+
+    --ff-montserrat: "Montserrat", sans-serif;
+    --ff-syne: "Syne", sans-serif;
+    --ff-inter: "Inter", sans-serif;
+    --fs-sm: 0.875rem;
+    --fs-base: 1rem;
+    --fs-lg: 2.5rem;
+    --fs-xlg: 4rem;
+    --fw-bold: 700;
+    --fw-medium: 500;
+}
+
+html {
+    font: var(--fw-medium) var(--fs-sm)/1.5 var(--ff-montserrat);
+}
